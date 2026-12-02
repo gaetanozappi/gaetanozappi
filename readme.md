@@ -1,7 +1,7 @@
 <img align="left" src="https://raw.githubusercontent.com/gaetanozappi/gaetanozappi/master/macbookPro.svg" width="312px" heigth="188px" />
 <div align="right">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaetanozappi&hide_title=true&layout=compact&show_icons=true&title_color=ffffff&icon_color=34abeb&text_color=daf7dc&bg_color=002b36" />
-<img src="https://github-readme-stats.vercel.app/api?username=gaetanozappi&hide_title=true&show_icons=true&hide=prs,issues,contribs&title_color=ffffff&icon_color=34abeb&text_color=daf7dc&bg_color=002b36" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=gaetanozappi&hide_title=true&layout=compact&show_icons=true&title_color=ffffff&icon_color=34abeb&text_color=daf7dc&bg_color=002b36" />
+<img src="https://github-stats-extended.vercel.app/api?username=gaetanozappi&hide_title=true&show_icons=true&hide=prs,issues,contribs&title_color=ffffff&icon_color=34abeb&text_color=daf7dc&bg_color=002b36" />
 </div>
 
 ### Programming Languages & Databases
